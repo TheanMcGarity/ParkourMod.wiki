@@ -1,0 +1,3 @@
+Welcome to the MadMincraftr's Parkour Mod wiki!
+
+Here, you learn information about every block/effect/item/...
