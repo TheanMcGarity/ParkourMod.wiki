@@ -1,4 +1,4 @@
 \<ROOT\>
 *      Home
 *      Blocks
-* *    Kill Brick
+* *      Kill Brick
