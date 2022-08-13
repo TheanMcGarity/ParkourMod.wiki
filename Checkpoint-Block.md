@@ -1,0 +1,1 @@
+The checkpoint block sets the players spawnpoint when they walk on it.
